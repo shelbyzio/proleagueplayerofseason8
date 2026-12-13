@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPER CUP Player List</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-black py-8 md:py-12">
+
+    <div class="max-w-7xl mx-auto px-4">
+        
+        <!-- -->
+        <div class="mb-12 md:mb-20">
+            <h1 class="text-3xl md:text-5xl font-extrabold text-white tracking-tight">ONE PRO LEAGUE PLAYERS</h1>
+            <br><br>
+            <div class="mt-6 flex items-center gap-3">
+                <div class="bg-gradient-to-r from-[#38003c] via-[#860086] to-[#38003c] p-[2px] rounded-full shadow-lg shadow-purple-900/50">
+                    <span class="flex items-center gap-3 bg-black text-white px-4 md:px-6 py-2 rounded-full text-xs md:text-sm font-bold tracking-widest uppercase">
+                        <img src="https://www.soccerzz.com//img/logos/competicoes/27_imgbank_lc_20250314102703.png" alt="Premier League Logo" class="w-6 h-6 md:w-8 md:h-8 object-contain">
+                        Port 1 Players
+                    </span>
+                </div>
+                <div class="h-px bg-gray-200 flex-grow max-w-[100px] md:max-w-[200px]"></div>
+            </div>
+
+            <div class="flex overflow-x-auto gap-4 md:gap-6 pb-6 mt-6 md:mt-10 hide-scrollbar cursor-grab">
+                <script>
+                    const players = [
+    "P - Real Madrid",
+    "J'z - Barcelona",
+    "y khaing - PSG",
+    "Toe Aung Hlaing Win - Como",
+    "Skino - Betis",
+    "kis me L - Dortmund",
+    "Wai Zaw Tun - Liverpool",
+    "Berra - Sporting",
+    "Ero - Arsenal"
+];
+                    const telegramLinks = [
+    "https://t.me/h_p_a10",
+    "https://t.me/Jackjxjx",
+    "",
+    "https://t.me/ToeAung16",
+    "https://t.me/Skino777",
+    "https://t.me/hhsjjdn",
+    "https://t.me/WaiZawTun14",
+    "https://t.me/BerraKio6623",
+    "https://t.me/nzp567"
+];
+                    const images = [
+    "14.png",
+    "15.png",
+    "16.png",
+    "17.png",
+    "18.png",
+    "19.png",
+    "20.png",
+    "21.png",
+    "22.png"
+                    ];
+
+                    for (let i = 0; i < players.length; i++) {
+                        document.write(`
+                            <div class="relative bg-gray-900 text-white rounded-[30px] md:rounded-[40px] shadow-2xl border border-gray-800 w-[240px] md:w-[300px] h-[400px] md:h-[500px] shrink-0 overflow-hidden flex flex-col justify-end">
+                                <div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: url('${images[i]}')">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black via-gray-900/40 to-transparent"></div>
+                                </div>
+                                <div class="relative z-10 px-6 py-8">
+                                    <h2 class="text-lg md:text-xl font-bold flex items-center gap-2 mb-4 md:mb-6 text-white">${players[i]} <span class="text-blue-500"><i class="fa-solid fa-circle-check"></i></span></h2>
+                                    <a href="${telegramLinks[i] || "#"}" ${telegramLinks[i] ? 'target="_blank"' : 'aria-disabled="true" style="pointer-events:none;opacity:.5"'} class="w-full bg-white text-black font-semibold py-2.5 md:py-3 rounded-full text-xs md:text-sm hover:bg-gray-200 transition text-center block">Play With Him</a>
+                                </div>
+                            </div>
+                        `);
+                    }
+                </script>
+            </div>
+        </div>
+
+        <!-- -->
+        <div class="mb-12 md:mb-20">
+            <div class="mt-6 flex items-center gap-3">
+                <div class="bg-gradient-to-r from-orange-500 via-red-600 to-orange-500 p-[2px] rounded-full shadow-lg shadow-orange-900/50">
+                    <span class="flex items-center gap-3 bg-black text-white px-4 md:px-6 py-2 rounded-full text-xs md:text-sm font-bold tracking-widest uppercase">
+                        <img src="https://www.soccerzz.com//img/logos/competicoes/27_imgbank_lc_20250314102703.png" alt="Laliga Logo" class="w-6 h-6 md:w-8 md:h-8 object-contain">
+                        Port 2 Players
+                    </span>
+                </div>
+                <div class="h-px bg-gray-800 flex-grow max-w-[100px] md:max-w-[200px]"></div>
+            </div>
+
+            <div class="flex overflow-x-auto gap-4 md:gap-6 pb-6 mt-6 md:mt-10 hide-scrollbar cursor-grab">
+                <script>
+                    const laligaPlayers = [
+    "Ye Thway - Aston Villa",
+    "Thiha Naing - Man City",
+    "Phyo Min Ko Ko - Galatasary",
+    "KoyeKyaw - Inter",
+    "Riii67 - Porto",
+    "zawzaw - Club Brugge",
+    "Slim Shady - Villarreal",
+    "Coco - Fenerbache",
+    "Hein Htet Naing - Bayern"
+];
+                    const laligaLinks = [
+    "https://t.me/yethway3354",
+    "https://t.me/Sweet19219",
+    "https://t.me/Jame_651",
+    "https://t.me/az05koye",
+    "https://t.me/TRiii_67",
+    "",
+    "https://t.me/Bs134679",
+    "https://t.me/urcoco123",
+    "https://t.me/HeinHtet_Nai"
+];
+                    const laligaImages = [
+    "23.png",
+    "24.png",
+    "25.png",
+    "26.png",
+    "27.png",
+    "28.png",
+    "29.png",
+    "30.png",
+    "31.png"
+                    ];
+
+                    for (let i = 0; i < laligaPlayers.length; i++) {
+                        document.write(`
+                            <div class="relative bg-gray-900 text-white rounded-[30px] md:rounded-[40px] shadow-2xl border border-gray-800 w-[240px] md:w-[300px] h-[400px] md:h-[500px] shrink-0 overflow-hidden flex flex-col justify-end">
+                                <div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: url('${laligaImages[i]}')">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black via-gray-900/40 to-transparent"></div>
+                                </div>
+                                <div class="relative z-10 px-6 py-8">
+                                    <h2 class="text-lg md:text-xl font-bold flex items-center gap-2 mb-4 md:mb-6 text-white">${laligaPlayers[i]} <span class="text-orange-500"><i class="fa-solid fa-circle-check"></i></span></h2>
+                                    <a href="${laligaLinks[i] || "#"}" ${laligaLinks[i] ? 'target="_blank"' : 'aria-disabled="true" style="pointer-events:none;opacity:.5"'} class="w-full bg-white text-black font-semibold py-2.5 md:py-3 rounded-full text-xs md:text-sm hover:bg-gray-200 transition text-center block">Play With Him</a>
+                                </div>
+                            </div>
+                        `);
+                    }
+                </script>
+            </div>
+        </div>
+
+        <!-- -->
+        <div class="mb-12 md:mb-20">
+            <div class="mt-6 flex items-center gap-3">
+                <div class="bg-gradient-to-r from-blue-700 via-white to-red-700 p-[2px] rounded-full shadow-lg shadow-blue-900/50">
+                    <span class="flex items-center gap-3 bg-black text-white px-4 md:px-6 py-2 rounded-full text-xs md:text-sm font-bold tracking-widest uppercase">
+                        <img src="https://www.soccerzz.com//img/logos/competicoes/27_imgbank_lc_20250314102703.png" alt="Serie A Logo" class="w-6 h-6 md:w-8 md:h-8 object-contain">
+                        Port 3 Players
+                    </span>
+                </div>
+                <div class="h-px bg-gray-800 flex-grow max-w-[100px] md:max-w-[200px]"></div>
+            </div>
+
+            <div class="flex overflow-x-auto gap-4 md:gap-6 pb-6 mt-6 md:mt-10 hide-scrollbar cursor-grab">
+                <script>
+                    const serieAPlayers = [
+    "S - Shakhtar",
+    "Zen Aku - LASK",
+    "Raizen - Vfb Stuttgart",
+    "TzaiPwint - Viking",
+    "Skino - Napoli",
+    "Min Min - Man United",
+    "Lanny - Atletico Madrid",
+    "PenGuin - RB Leipzig",
+    "Min Khant - LOSC"
+];
+                    const serieALinks = [
+    "https://t.me/Shine6326",
+    "",
+    "https://t.me/Raizen1233",
+    "https://t.me/Pwintm",
+    "https://t.me/Skino777",
+    "https://t.me/aamk79",
+    "https://t.me/layp07",
+    "https://t.me/penguin3244",
+    "https://t.me/minkhantkoko245"
+];
+                    const serieAImages = [
+    "32.png",
+    "33.png",
+    "34.png",
+    "35.png",
+    "36.png",
+    "37.png",
+    "38.png",
+    "39.png",
+    "40.png"
+                    ];
+
+                    for (let i = 0; i < serieAPlayers.length; i++) {
+                        document.write(`
+                            <div class="relative bg-gray-900 text-white rounded-[30px] md:rounded-[40px] shadow-2xl border border-gray-800 w-[240px] md:w-[300px] h-[400px] md:h-[500px] shrink-0 overflow-hidden flex flex-col justify-end">
+                                <div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: url('${serieAImages[i]}')">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black via-gray-900/40 to-transparent"></div>
+                                </div>
+                                <div class="relative z-10 px-6 py-8">
+                                    <h2 class="text-lg md:text-xl font-bold flex items-center gap-2 mb-4 md:mb-6 text-white">${serieAPlayers[i]} <span class="text-red-500"><i class="fa-solid fa-circle-check"></i></span></h2>
+                                    <a href="${serieALinks[i] || "#"}" ${serieALinks[i] ? 'target="_blank"' : 'aria-disabled="true" style="pointer-events:none;opacity:.5"'} class="w-full bg-white text-black font-semibold py-2.5 md:py-3 rounded-full text-xs md:text-sm hover:bg-gray-200 transition text-center block">Play With Him</a>
+                                </div>
+                            </div>
+                        `);
+                    }
+                </script>
+            </div>
+        </div>
+
+        <!-- -->
+        <div>
+            <div class="mt-6 flex items-center gap-3">
+                <div class="bg-gradient-to-r from-red-600 via-yellow-400 to-green-600 p-[2px] rounded-full shadow-lg shadow-yellow-900/50">
+                    <span class="flex items-center gap-3 bg-black text-white px-4 md:px-6 py-2 rounded-full text-xs md:text-sm font-bold tracking-widest uppercase">
+                        <img src="https://www.soccerzz.com//img/logos/competicoes/27_imgbank_lc_20250314102703.png" alt="MNL Logo" class="w-6 h-6 md:w-8 md:h-8 object-contain">
+                        Port 4 Players
+                    </span>
+                </div>
+                <div class="h-px bg-gray-800 flex-grow max-w-[100px] md:max-w-[200px]"></div>
+            </div>
+
+            <div class="flex overflow-x-auto gap-4 md:gap-6 pb-6 mt-6 md:mt-10 hide-scrollbar cursor-grab">
+                <script>
+                    const mnlPlayers = [
+    "Khine Khant - Bodo Glimt",
+    "KLH00 - Roma",
+    "Hein Min Myat - Lens",
+    "Shin Khant - PSV",
+    "Dan Dan - Slavia Praha",
+    "Shinethura - AEK",
+    "Adoe - Feyenoord",
+    "Buggy - Sabah",
+    "PSTW - Slovan"
+];
+                    const mnlLinks = [
+    "https://t.me/khinekhant_7",
+    "https://t.me/Khine_Lin_Htay",
+    "https://t.me/sakmkl",
+    "https://t.me/Equiwxxx",
+    "https://t.me/RKO972",
+    "",
+    "https://t.me/Adoee_Rm",
+    "https://t.me/agmyintmyat27",
+    "https://t.me/aungnayzan"
+];
+                    const mnlImages = [
+    "41.png",
+    "42.png",
+    "43.png",
+    "44.png",
+    "45.png",
+    "46.png",
+    "47.png",
+    "48.png",
+    "49.png"
+                    ];
+
+                    for (let i = 0; i < mnlPlayers.length; i++) {
+                        document.write(`
+                            <div class="relative bg-gray-900 text-white rounded-[30px] md:rounded-[40px] shadow-2xl border border-gray-800 w-[240px] md:w-[300px] h-[400px] md:h-[500px] shrink-0 overflow-hidden flex flex-col justify-end">
+                                <div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: url('${mnlImages[i]}')">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black via-gray-900/40 to-transparent"></div>
+                                </div>
+                                <div class="relative z-10 px-6 py-8">
+                                    <h2 class="text-lg md:text-xl font-bold flex items-center gap-2 mb-4 md:mb-6 text-white">${mnlPlayers[i]} <span class="text-yellow-500"><i class="fa-solid fa-circle-check"></i></span></h2>
+                                    <a href="${mnlLinks[i] || "#"}" ${mnlLinks[i] ? 'target="_blank"' : 'aria-disabled="true" style="pointer-events:none;opacity:.5"'} class="w-full bg-white text-black font-semibold py-2.5 md:py-3 rounded-full text-xs md:text-sm hover:bg-gray-200 transition text-center block">Play With Him</a>
+                                </div>
+                            </div>
+                        `);
+                    }
+                </script>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
